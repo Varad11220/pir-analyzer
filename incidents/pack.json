@@ -1,0 +1,23 @@
+[
+  {
+    "id": "aws-2025-10",
+    "provider": "AWS",
+    "title": "Amazon DynamoDB service disruption, N. Virginia (us-east-1)",
+    "date": "2025-10-19",
+    "url": "https://aws.amazon.com/message/101925/"
+  },
+  {
+    "id": "cloudflare-2025-11",
+    "provider": "Cloudflare",
+    "title": "Global network outage",
+    "date": "2025-11-18",
+    "url": "https://blog.cloudflare.com/18-november-2025-outage/"
+  },
+  {
+    "id": "crowdstrike-2024-07",
+    "provider": "CrowdStrike",
+    "title": "Falcon sensor content update (Channel File 291) crashed ~8.5M Windows hosts",
+    "date": "2024-07-19",
+    "url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/"
+  }
+]
