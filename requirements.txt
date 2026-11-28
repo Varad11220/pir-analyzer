@@ -1,0 +1,6 @@
+google-genai
+requests
+beautifulsoup4
+pypdf
+python-dotenv
+streamlit
